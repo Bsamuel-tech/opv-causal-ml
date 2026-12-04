@@ -85,9 +85,9 @@ S5 — CATE Distribution,Mean CATE,-0.024568 eV
 S5 — CATE Distribution,Min CATE,-0.047691 eV
 S5 — CATE Distribution,Max CATE,+0.016957 eV
 S5 — CATE Distribution,Std Dev,0.011371 eV
-S5 — CATE Distribution,Calibration p,0.0039** well calibrated
-S5 — CATE Distribution,Heterogeneity p,p=0.629 (one-sided HC3) — not significant; no statistically supported heterogeneity detected at n=598
-S5 — CATE Distribution,Interpretation,Mean effect confirmed (p=0.0039); differential prediction test not significant (p=0.629) — no statistically supported heterogeneity across molecular weight or conjugation length at n=598. Variation in point estimates is exploratory and should not be interpreted as confirmed distinct response groups.
+S5 — CATE Distribution,Calibration coefficient (mean forest prediction),estimate=0.9821; SE=0.1823; t=5.388; p=0.0039 (one-sided). The p-value tests whether the coefficient differs from zero — it does not test equality to 1 and does not independently establish calibration. The 95% CI is [0.623; 1.341]; this interval includes 1 (perfect calibration) but is wide.
+S5 — CATE Distribution,Heterogeneity p,p=0.629 (one-sided; differential forest prediction coefficient=0.1047; SE=0.2134) — not significant; no statistically supported heterogeneity detected at n=598
+S5 — CATE Distribution,Interpretation,The mean forest prediction coefficient (0.9821) differs from zero (p=0.0039); its 95% CI [0.623; 1.341] includes 1 and does not independently establish that the forest is well calibrated. The differential prediction test is not significant (p=0.629); no statistically supported treatment-effect heterogeneity is detected across molecular weight or conjugation length at n=598. CATE maps are exploratory and should not be interpreted as evidence of confirmed distinct molecular response groups.
 S5 — CATE Distribution,Figures produced,"cate_ewg_homo_distribution.png, cate_ewg_vs_molweight.png"
 S6 — xTB Shift Validation,Candidate 1,SAScore=3.128 | ML_shift=-0.0050 eV | xTB_parent=-5.7092 eV | xTB_modified=-5.8974 eV | xTB_shift=-0.1882 eV | Shift_error=0.1832 eV | PASS — shift-error threshold 0.25 eV
 S6 — xTB Shift Validation,Candidate 2,SAScore=3.166 | ML_shift=-0.0050 eV | xTB_parent=-5.7092 eV | xTB_modified=-5.8097 eV | xTB_shift=-0.1005 eV | Shift_error=0.0955 eV | PASS — shift-error threshold 0.25 eV
