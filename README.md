@@ -67,10 +67,10 @@ This difference indicates that random splitting can overestimate predictive perf
 
 The nuisance-model diagnostics were:
 
-- Treatment model (`ml_l`): R² = 0.181; RMSE = 0.133 eV.
-- Outcome model (`ml_m`): R² = 0.735.
+- Outcome model (`ml_l`): R² = 0.181; RMSE = 0.133 eV.
+- Treatment model (`ml_m`): R² = 0.735; RMSE = 0.684 EWG-score units.
 
-These metrics describe the predictive performance of the nuisance models used in the DML procedure.
+In DoubleML's partially linear regression, `ml_l` predicts the outcome (HOMO energy) from covariates, and `ml_m` predicts the treatment (EWG score) from covariates. These metrics describe the predictive performance of the nuisance models used in the DML procedure.
 
 ### 2.5 Causal forest analysis
 
