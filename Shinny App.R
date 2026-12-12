@@ -99,7 +99,7 @@ ui <- fluidPage(
                           p("Samuel Bizimana | JUNIA ISEN | Supervisor: Dr. Kekeli N'KONOU",
                             style = "color:#6c757d; margin-bottom:16px;"),
                           p("This application demonstrates the causal ML pipeline applied to
-               15,529 organic acceptor molecules. Select a molecule on the
+               15,403 organic acceptor molecules. Select a molecule on the
                Design Engine tab to see per-molecule CATE estimates and
                counterfactual design reasoning.")
                       )
@@ -174,7 +174,7 @@ ui <- fluidPage(
                                           tags$small("R 4.6.0 + Python 3.10"))),
                             column(2, div(class = "step-box", div(class="step-num","Phase 1"),
                                           strong("Dataset"), br(),
-                                          tags$small("15,529 molecules"))),
+                                          tags$small("15,403 molecules"))),
                             column(2, div(class = "step-box", div(class="step-num","Phase 2"),
                                           strong("Causal Analysis"), br(),
                                           tags$small("DML + Forests + Sensitivity"))),

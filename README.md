@@ -1,9 +1,9 @@
-# Causal Machine Learning for Organic Acceptor Design
+# Beyond Molecular Property Prediction: Causal and Uncertainty-Aware AI for Molecular Modification in Organic Photovoltaic Acceptors
 
 **Author:** Samuel Bizimana  
 **Institution:** JUNIA ISEN  
 **Supervisor:** Dr. Kekeli N'KONOU  
-**Target Journal:** Nature Machine Intelligence  
+**Target:** Manuscript in preparation, "Beyond Molecular Property Prediction: Causal and Uncertainty-Aware AI for Molecular Modification in Organic Photovoltaic Acceptors"  
 **GitHub Repository:** https://github.com/Bsamuel-tech/opv-causal-ml  
 **Pipeline Documentation:** https://github.com/Bsamuel-tech/opv-causal-ml/blob/main/PIPELINE.md
 
