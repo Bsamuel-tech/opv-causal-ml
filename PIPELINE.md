@@ -82,7 +82,7 @@ The file hashes listed above were last verified on 22 October 2026. They should 
 - DML cross-fitting uses scaffold-grouped folds (cyclic round-robin assignment, not random) to prevent train/test scaffold overlap. Fold sizes at seed 1: 118 / 131 / 151 / 79 / 119 molecules. Sizes vary across seeds by design.
 - `causal_forest.R` passes `clusters = scaffold_cluster_ids` (288 integer cluster IDs) to `grf::causal_forest()` for cluster-robust variance estimation.
 - `dml_analysis.R` applies a post-hoc scaffold cluster-robust sandwich SE correction (Cameron & Miller 2015, rowMeans across 20 reps). Output in `results/tables/dml_cluster_robust.csv`. The i.i.d. SEs in `dml_ewg_corrected.csv` are also retained for comparison.
-- Section B bootstrap (causal subset, n=598): gap mean=0.316, 95% CI [0.164, 0.486]. Large gap confirms scaffold leakage in naive random splits, validating scaffold-grouped cross-fitting in all Phase 2 models.
+- Section B repeated scaffold splits (causal subset, n=598): gap mean=0.316, 95% CI [0.164, 0.486]. Large gap confirms scaffold leakage in naive random splits, validating scaffold-grouped cross-fitting in all Phase 2 models.
 - Causal subset (598 molecules) is distinct from the full dataset (15,403 molecules). All Phase 2 causal estimates apply only to the causal subset.
 - xTB must be installed separately and available on PATH for `step2_xtb_validation.py` to run.
 - IV exclusion restriction for `nonarom_cc` is chemically uncertain. Non-aromatic C=C bonds may directly affect conjugation length and orbital energies. IV coefficients (~-0.066 eV) are approximately 3.7x larger than DML estimates; IV supports the direction but not the magnitude. IV results reported for transparency; DML is the primary estimate.

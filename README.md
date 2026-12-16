@@ -55,7 +55,7 @@ The IV analysis is therefore reported as supplementary evidence in Section S3. D
 
 `halogen_count` is retained as a confounder because it captures structural information beyond its weighted contribution to the Hammett EWG score.
 
-A bootstrap leakage analysis was conducted to assess the effect of molecular scaffold overlap on predictive performance.
+A repeated scaffold-based (20 x 80/20) evaluation was conducted to assess the effect of molecular scaffold overlap on predictive performance.
 
 Across the full dataset, the mean leakage gap was 0.0194 over 20 random seeds, with all observed gaps below the predefined 0.15 threshold.
 
@@ -245,8 +245,8 @@ GitHub's browser preview may not display files larger than 1 MB. To access these
 
 - 15,403 assembled molecular records.
 - 599 experimental acceptors after dataset construction and filtering.
-- CEP acceptor filter pass rate: 99.32%.
-- Full-dataset bootstrap leakage gap mean: 0.0194 across 20 seeds.
+- CEP acceptor filter pass rate: 99.16% (14,804 of 14,929).
+- Full-dataset random-versus-scaffold R² gap mean: 0.0194 across 20 repeated 80/20 splits.
 - Causal subset leakage analysis completed separately.
 
 </details>
@@ -327,7 +327,7 @@ conda env create -f environment.yml
 conda activate causal-mol
 ```
 
-### Run the bootstrap leakage analysis
+### Run the repeated scaffold-split analysis
 
 ```bash
 python scripts/phase1_data/fix4_bootstrap_leakage.py

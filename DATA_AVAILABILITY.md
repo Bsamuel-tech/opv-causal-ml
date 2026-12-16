@@ -14,9 +14,12 @@
 - Access: Full database downloaded as moldata.csv (563 MB, not tracked in Git)
 - Filters applied:
   - Random sample of 15,000 from 2,322,849 total molecules (seed=42)
-  - SMILES validation, canonicalisation and deduplication, then HOMO: -8 to -3 eV, LUMO: -6 to -1 eV, Bandgap: 0.5 to 4.0 eV (14,930 molecules retained)
+  - SMILES validation with RDKit: 14,930 of 15,000 sampled molecules are valid (70 invalid removed)
+  - Canonical-SMILES deduplication: 14,929 retained (1 duplicate removed)
+  - Property range filters (HOMO -8 to -3 eV, LUMO -6 to -1 eV, Bandgap 0.5 to 4.0 eV): all 14,929 pass
+  - Merge with 599 experimental molecules (no overlap): 15,528 records
   - Acceptor structural filter: LUMO < -2.0 eV, Bandgap < 3.5 eV, HOMO < -4.5 eV
-  - 14,804/14,930 molecules pass the acceptor filter (99.16%); the 126 that fail are excluded
+  - 14,804/14,929 CEP molecules pass the acceptor filter (99.16%); the 125 that fail are excluded, giving 15,403 records
 - Properties: DFT-computed at B3LYP level
 
 ### Combined dataset
